@@ -1,6 +1,5 @@
 // two.js
-import helloOdinite from "./one.js"
+import greeting, { farewell } from "./one.js"
 
-// console.log(greeting);
-// console.log(farewell);
-console.log(helloOdinite);
+console.log(greeting);
+console.log(farewell);
